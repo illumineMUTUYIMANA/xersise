@@ -14,4 +14,4 @@ function primes(start, end){
         }
     }return arr.length>0? arr:null;
 }
-console.log(primes(150,200));
+console.log(primes(100,200));
